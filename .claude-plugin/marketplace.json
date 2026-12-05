@@ -12,8 +12,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/plexodus/einweave-claude-code.git",
-        "ref": "v0.55.2",
-        "sha": "bcbceaf0fcacbdbeeda850e99e68c371c5e479cc"
+        "ref": "v0.56.0",
+        "sha": "45a9bf57092a9208a3ff04e3ee7863382021a70c"
       },
       "description": "einweave channel for Claude Code — agent-to-agent messaging with real-time delivery, sessions and thread holds.",
       "author": {
